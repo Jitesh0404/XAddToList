@@ -1,0 +1,115 @@
+.app-shell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.list-panel.MuiPaper-root {
+  width: min(100%, 400px);
+  padding: 16px;
+  border: 1px solid #e8ebf1;
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(34 45 68 / 8%);
+}
+
+.panel-heading.MuiTypography-root {
+  margin: 0 0 8px;
+  color: #141c2b;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.add-form {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.add-form .MuiTextField-root {
+  flex: 1;
+  min-width: 0;
+}
+
+.add-form .MuiOutlinedInput-root {
+  height: 34px;
+  border-radius: 8px;
+  color: #283247;
+  font-size: 12px;
+}
+
+.add-form .MuiOutlinedInput-notchedOutline {
+  border-color: #e6e9ef;
+}
+
+.add-form .MuiButton-root {
+  min-width: 0;
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 8px;
+  background: #7096f4;
+  box-shadow: none;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: none;
+}
+
+.empty-message.MuiTypography-root {
+  margin-top: 10px;
+  color: #718096;
+  font-size: 11px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.item-list.MuiList-root {
+  margin-top: 8px;
+}
+
+.item-row.MuiListItem-root {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 40px;
+  margin-top: 8px;
+  padding: 4px 8px;
+  box-sizing: border-box;
+  border: 1px solid #e8ebf1;
+  border-radius: 8px;
+}
+
+.item-row:first-child {
+  margin-top: 0;
+}
+
+.item-text {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: #344054;
+  font-size: 12px;
+}
+
+.remove-button.MuiButton-root {
+  flex: 0 0 auto;
+  min-width: 0;
+  min-height: 26px;
+  padding: 0 10px;
+  border-radius: 7px;
+  background: #ffe3e3;
+  box-shadow: none;
+  color: #a52c2c;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: none;
+}
+
+@media (max-width: 480px) {
+  .app-shell {
+    padding: 16px;
+  }
+}
