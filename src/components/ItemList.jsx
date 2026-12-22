@@ -1,4 +1,4 @@
-import { Box, Button, List, ListItem, Typography } from '@mui/material'
+import { Box, Button, List, ListItem, Typography } from "@mui/material";
 
 function ItemList({ items, onRemove }) {
   if (items.length === 0) {
@@ -6,7 +6,7 @@ function ItemList({ items, onRemove }) {
       <Typography component="p" className="empty-message">
         No items yet. Add your first one!
       </Typography>
-    )
+    );
   }
 
   return (
@@ -28,7 +28,7 @@ function ItemList({ items, onRemove }) {
         </ListItem>
       ))}
     </List>
-  )
+  );
 }
 
-export default ItemList
+export default ItemList;
